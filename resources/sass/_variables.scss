@@ -1,0 +1,49 @@
+// PokéVault theme for Bootstrap 5 (laravel/ui preset).
+// Colors come from the design system: dark navy + gold.
+
+// Body
+$body-bg: #0A1122;
+$body-color: #EEE7D7;
+$body-secondary-color: #93A0BC;
+
+// Brand colors
+$primary: #D4AF6A;
+$secondary: #93A0BC;
+$success: #46C79A;
+$danger: #EC6F6F;
+$warning: #F2DBA6;
+$info: #3FB6B0;
+$dark: #101A31;
+$light: #EEE7D7;
+
+// Typography
+$font-family-sans-serif: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+$headings-font-family: 'Lora', Georgia, serif;
+$headings-font-weight: 600;
+$font-size-base: .9375rem;
+$line-height-base: 1.55;
+
+// Shapes
+$border-radius: .625rem;
+$border-radius-sm: .5rem;
+$border-radius-lg: 1.125rem;
+$border-color: #22314F;
+
+// Links
+$link-color: #F2DBA6;
+$link-decoration: none;
+
+// Forms
+$input-bg: #0C1428;
+$input-color: #EEE7D7;
+$input-border-color: #22314F;
+$input-placeholder-color: #5E6B88;
+$input-focus-border-color: #D4AF6A;
+$input-focus-box-shadow: 0 0 0 .25rem rgba(212, 175, 106, .15);
+$form-select-bg: #0C1428;
+
+// Components
+$card-bg: #101A31;
+$modal-content-bg: #121D38;
+$dropdown-bg: #16233F;
+$dropdown-link-color: #EEE7D7;

@@ -1,0 +1,4 @@
+# File .bat harus tetap CRLF supaya jalan di Windows, .sh harus LF
+* text=auto
+*.bat -text
+*.sh text eol=lf
